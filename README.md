@@ -1,4 +1,49 @@
-## Hi there 👋
+# Hi, I'm Darya! 👋
+
+### ISTQB-Certified QA Engineer | Software Testing | Quality Mentorship
+
+I'm a QA Engineer based in Lisbon, Portugal, with approximately 5 years of combined experience across software testing, quality assurance, quality control and process improvement in international environments.
+
+My expertise combines hands-on technical testing with analytical thinking, quality management, process optimization, team coordination and mentoring.
+
+### 🔍 Areas of Expertise
+
+- Functional, Regression, Integration and End-to-End Testing
+- REST API Testing and Database Validation
+- Requirements Analysis and Test Design
+- Test Documentation and Defect Management
+- Root Cause Analysis and Risk-Based Testing
+- QA Process Improvement and Quality Management
+- Team Collaboration and Mentoring
+
+### 🛠️ Technical Skills
+
+- **Testing:** Manual Testing, API Testing, Web and Mobile Testing
+- **Test Automation:** Playwright, Cypress
+- **API & Database:** Postman, REST API, SQL, MySQL
+- **CI/CD & Version Control:** Jenkins, Git, GitHub
+- **Test Management:** Azure DevOps, Jira
+- **Methodologies:** Agile, Scrum, STLC
+
+### 🌱 Currently Learning
+
+- AI-Assisted Software Testing
+- Generative AI and Prompt Engineering
+- AI-Powered Test Automation
+- LLM Testing and Evaluation
+- Advanced Playwright Automation
+
+### 📂 About My Portfolio
+
+This GitHub profile is a space where I share practical QA projects, reusable testing resources, test documentation, automation examples and experiments with AI-assisted quality engineering.
+
+I am passionate about delivering reliable products, identifying potential risks early and continuously improving software quality and testing processes.
+
+### 📍 Let's Connect
+
+- Based in Lisbon, Portugal
+- ISTQB Certified Tester – Foundation Level
+- Open to opportunities in Software Quality Assurance, Functional Testing, Quality Management and QA Coordination## Hi there 👋
 
 <!--
 **DaryaProkharchyk/DaryaProkharchyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
