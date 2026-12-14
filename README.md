@@ -25,6 +25,17 @@ My expertise combines hands-on technical testing with analytical thinking, quali
 - **Test Management:** Azure DevOps, Jira
 - **Methodologies:** Agile, Scrum, STLC
 
+## 🎓 Certifications & Professional Development
+
+- **ISTQB® Certified Tester – Foundation Level (CTFL)**  
+  PSTQB | May 2026
+- **Automation QA Engineer — With Honors**  
+  Cerebrum Hub | December 2024 | 140 hours
+- **5 Day Coding Challenge**  
+  Code Institute | April 2024
+
+📂 [View all certificates](https://github.com/DaryaProkharchyk/professional-certifications)
+
 ### 🌱 Currently Learning
 
 - AI-Assisted Software Testing
