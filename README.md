@@ -43,7 +43,7 @@ I am passionate about delivering reliable products, identifying potential risks 
 
 - Based in Lisbon, Portugal
 - ISTQB Certified Tester – Foundation Level
-- Open to opportunities in Software Quality Assurance, Functional Testing, Quality Management and QA Coordination## Hi there 👋
+- Open to opportunities in Software Quality Assurance, Functional Testing, Quality Management and QA Coordination## 
 
 <!--
 **DaryaProkharchyk/DaryaProkharchyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
