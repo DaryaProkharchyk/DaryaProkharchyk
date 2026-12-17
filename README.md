@@ -48,6 +48,8 @@ suite containing over 500 automated tests.
   PSTQB | May 2026
 - **Automation QA Engineer — With Honors**  
   Cerebrum Hub | December 2024 | 140 hours
+- **Claude 101 — Course Completion Badge**  
+  Claude Academy (Anthropic) | December 2026 | [Verify badge](https://academy.claude.com/verify/979e5767c3a6db1d078bc7d3b438e5ab)
 - **5 Day Coding Challenge**  
   Code Institute | April 2024
 
