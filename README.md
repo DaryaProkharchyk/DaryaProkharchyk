@@ -25,6 +25,23 @@ My expertise combines hands-on technical testing with analytical thinking, quali
 - **Test Management:** Azure DevOps, Jira
 - **Methodologies:** Agile, Scrum, STLC
 
+## 📂 QA Portfolio
+
+### Risk-Based Test Automation Audit & Improvement Strategy
+
+A real-world professional case study focused on improving 
+the effectiveness of an existing regression automation 
+suite containing over 500 automated tests.
+
+- Automation coverage and gap analysis
+- Historical defect analysis
+- Risk-based prioritisation and improvement strategy
+- Playwright test design and assertion quality
+- AI-assisted analysis using Claude in VS Code
+- Automation backlog and implementation handover
+
+🔗 [Explore the case study](https://github.com/DaryaProkharchyk/qa-automation-strategy)
+
 ## 🎓 Certifications & Professional Development
 
 - **ISTQB® Certified Tester – Foundation Level (CTFL)**  
